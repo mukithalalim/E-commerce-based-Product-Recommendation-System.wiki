@@ -1,1 +1,1 @@
-[SRS : ](C01_Project Proposal_Group-7.docx)
+[SRS : ](https://github.com/mukithalalim/E-commerce-based-Product-Recommendation-System/blob/main/C01_Project%20Proposal_Group-7.docx)
