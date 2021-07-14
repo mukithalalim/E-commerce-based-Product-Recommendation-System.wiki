@@ -1,0 +1,1 @@
+![Database Design](https://github.com/mukithalalim/E-commerce-based-Product-Recommendation-System/blob/main/Database%20Design.png)
